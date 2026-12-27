@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./lazy-esm-4-CuFQKn04.js","./index-efiA2NHO.js","./index-BzcqmnfG.css","./definitions-DMwAoEbR.js"])))=>i.map(i=>d[i]);
+import{L as t,M as r}from"./index-efiA2NHO.js";import{E as m,D as _,f as i}from"./definitions-DMwAoEbR.js";const a=t("Filesystem",{web:()=>r(()=>import("./lazy-esm-4-CuFQKn04.js"),__vite__mapDeps([0,1,2,3]),import.meta.url).then(e=>new e.FilesystemWeb)});i();export{_ as Directory,m as Encoding,a as Filesystem};

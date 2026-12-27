@@ -1,0 +1,1 @@
+import{e,p as r,s,c as a,d as t}from"./plate-edge-CZKiXorN.js";import{addFrames as m}from"./posScene-DO7zUdOb.js";import"./index-efiA2NHO.js";m(t.frames,{centre:a,screen:s,press:r,edge:e});const c=!0;export{c as ready};

@@ -1,0 +1,1 @@
+import{p as a,d as r,r as s,g as o,a as t}from"./plate-pen-BCjzVpHs.js";import{addFrames as m}from"./posScene-DO7zUdOb.js";import"./index-efiA2NHO.js";m(t.frames,{goal:o,rush:s,dist:r,pen:a});const i=!0;export{i as ready};
